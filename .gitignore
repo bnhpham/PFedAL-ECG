@@ -1,0 +1,36 @@
+# Generated data, models and results of local runs
+outputs/
+*.npy
+*.npz
+*.pt
+
+# Raw PhysioNet recordings
+*.dat
+*.hea
+*.atr
+
+# Secrets
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and operating system
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Notes
+notes/
+*.pdf
