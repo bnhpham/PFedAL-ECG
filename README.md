@@ -94,7 +94,7 @@ Personalization helps most where the pre-trained model fails, which is the case 
 |---|---|---|---|---|---|---|---|
 | 232 | 884 | 187 | 697 | 0 | 0 | about 52 | about 100 |
 | 233 | 1,533 | 1,113 | 4 | 414 | 2 | about 58 | about 99 |
-| 213 | 1,619 | 1,352 | 13 | 107 | 147 | about 89 | about 95 |
+<!--| 213 | 1,619 | 1,352 | 13 | 107 | 147 | about 89 | about 95 |-->
 
 - **Patient 232** (female, 76) has a rhythm compatible with sick sinus syndrome. 79% of the test beats are S beats, while S makes up only about 2% of the server data. These are 76% of all S beats in the test data, so the S result depends strongly on this one patient.
 - **Patient 233** (male, 57) has many V beats of different shapes. They make up 27% of the test beats, but only about 7% of the server data. They often come as single extra beats between normal ones. Missed V beats explain only a small part of the low pre-trained accuracy: the model makes about 640 errors for this patient, but misses only 99 V beats across all clients. Most of the errors are therefore N beats assigned to another class.
